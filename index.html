@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Beranda | Website Sekolah</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family:"Segoe UI", Arial, sans-serif;
+  background:#f4f7f6;
+  color:#2c2c2c;
+}
+/* NAVBAR */
+nav{
+  background:#0f5132;
+  padding:15px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+nav .logo-container{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:#fff;
+  font-size:22px;
+  font-weight:700;
+}
+
+.logo-container img{
+  width:45px;
+  height:45px;
+  object-fit:contain;
+}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:20px;
+  margin:0;
+}
+nav ul li a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:500;
+}
+nav ul li a:hover{
+  text-decoration:underline;
+}
+/* HERO */
+header{
+  background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)), url('wa 2.jpeg');
+  background-size:cover;
+  background-position:center;
+  color:#fff;
+  padding:110px 8%;
+}
+header h1{
+  font-size:42px;
+  max-width:700px;
+}
+header p{
+  font-size:18px;
+  max-width:650px;
+  margin:20px 0 30px;
+}
+header a{
+  background:#198754;
+  color:#fff;
+  padding:14px 26px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:600;
+}
+header a:hover{
+  background:#157347;
+}
+/* SECTION */
+section{
+  padding:70px 8%;
+}
+section h2{
+  color:#0f5132;
+  font-size:32px;
+  margin-bottom:20px;
+}
+/* PROFILE */
+.profile{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+}
+.profile img{
+  width:100%;
+  border-radius:16px;
+}
+/* CARD */
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:25px;
+  margin-top:30px;
+}
+.card{
+  background:#fff;
+  padding:25px;
+  border-radius:16px;
+  box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+.card h3{
+  color:#198754;
+}
+/* CTA */
+.cta{
+  background:#0f5132;
+  color:#fff;
+  text-align:center;
+  border-radius:20px;
+}
+.cta a{
+  display:inline-block;
+  margin-top:20px;
+  background:#ffc107;
+  color:#000;
+  padding:14px 26px;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:600;
+}
+/* FOOTER */
+footer{
+  background:#0f5132;
+  color:#fff;
+  text-align:center;
+  padding:25px;
+  font-size:14px;
+}
+@media(max-width:768px){
+  .profile{
+    grid-template-columns:1fr;
+  }
+  header h1{
+    font-size:34px;
+  }
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo-container">
+    <img src="logo.jpeg" alt="Logo Sekolah">
+    <span>Sekolah Islam Terpadu</span>
+  </div>
+
+  <ul>
+    <li><a href="profil.html">Profil</a></li>
+    <li><a href="program.html">Program</a></li>
+    <li><a href="pendafaran.html">Pendaftaran</a></li>
+    <li><a href="kontak.html">Kontak</a></li>
+    <li><a href="admin.html">Admin only</a></li>
+  </ul>
+</nav>
+
+<header>
+  <h1>Mewujudkan Generasi Beriman, Berilmu, dan Berakhlak Mulia</h1>
+  <p>Sekolah Islam Terpadu yang mengintegrasikan pendidikan akademik dengan nilai-nilai keislaman untuk masa depan yang unggul.</p>
+  <a href="pendafaran.html">Daftar Sekarang</a>
+</header>
+
+<section>
+  <h2>Tentang Sekolah</h2>
+  <div class="profile">
+    <div>
+      <p>Sekolah kami merupakan lembaga pendidikan yang berkomitmen membentuk peserta didik yang cerdas secara akademik, kuat dalam iman, dan berakhlak mulia. Proses pembelajaran dirancang secara terstruktur, modern, dan berlandaskan nilai-nilai Islam.</p>
+    </div>
+    <img src="sekolah.jpg" alt="Sekolah">
+  </div>
+</section>
+
+<section>
+  <h2>Program Unggulan</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Tahfidz Al-Qur'an</h3>
+      <p>Pembinaan hafalan Al-Qur'an secara bertahap dan terarah.</p>
+    </div>
+    <div class="card">
+      <h3>Akademik Unggul</h3>
+      <p>Kurikulum nasional dengan metode pembelajaran modern.</p>
+    </div>
+    <div class="card">
+      <h3>Pembiasaan Ibadah</h3>
+      <p>Penanaman nilai keislaman dalam kehidupan sehari-hari.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <h2>Pendaftaran Peserta Didik Baru</h2>
+  <p>Bergabunglah bersama kami untuk mencetak generasi Islami yang unggul.</p>
+  <a href="kontak.html">Informasi Pendaftaran</a>
+</section>
+
+<footer>
+  <p>&copy; 2026 Sekolah Islam Terpadu | Website Resmi</p>
+</footer>
+
+</body>
+</html>
